@@ -1,7 +1,14 @@
 ---
-slug: total_lawn_solutions
+workflow: v1
+name: Total Lawn Solutions
+type: prospect
 status: MOCKED
-last_touched: 2026-11-10
+next: 'Mockup built in site/; no pitch drafted - decide: pitch or drop'
+blocker: none
+last_touched: '2026-11-10'
+repo: /workspace/clients/total_lawn_solutions
+deploy: —
+slug: total_lawn_solutions
 ---
 
 # Total Lawn Solutions — client record
